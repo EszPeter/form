@@ -1,0 +1,27 @@
+body{
+    text-align: center;
+    background-image: url(beach-view-with-clear-blue-water-lp-t1024x480.avif);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+form{
+    max-width: fit-content;
+    margin: auto;
+    text-align: left;
+}
+
+fieldset{
+    border: 4px solid green;
+    margin-bottom: 20px;
+}
+
+input,label,select{
+    margin: 8px;
+}
+
+#egesz{
+    background-color: rgb(114, 114, 114, 0.6);
+    
+}
